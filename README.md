@@ -4,31 +4,46 @@
 
 <div align="center">
   <a href="https://github.com/jalalasaim2004-ops">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%26+Full-Stack+Developer;AI+Specialist+%26+Cloud+Enthusiast;Explore+my+projects+categorized+by+tech+stack!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%26+Full-Stack+Developer;AI+Specialist+%26+Cloud+Enthusiast;Available+for+Exciting+Job+Opportunities!" alt="Typing SVG" />
   </a>
 </div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%88%D8%AF%D9%8A-7b2b123a7" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://jalalasaim2004-ops.github.io/-Engineer-Jalal-Mahmoudi-2" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-00C7B7?style=for-the-badge&logo=react&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="https://github.com/jalalasaim2004-ops" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
+
+<br />
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🚀 **Software Engineer** passionate about building modern web, interactive 3D, and high-performance desktop applications.
-- 💡 **AI Specialist:** Integrating generative AI capabilities (Google GenAI, LLMs) into real-world software.
+- 🚀 **Software Engineer** passionate about building modern web applications, interactive 3D interfaces, and high-performance desktop software.
+- 💡 **AI Specialist:** Integrating Generative AI capabilities (Google GenAI, LLMs) into real-world software.
 - 🛠️ **System Integrator:** Experience developing desktop solutions (Electron) connecting to ERPs like YemenSoft.
+- 💼 **Open to Work:** Ready for full-time, part-time, and freelance software engineering opportunities.
 
 ---
 
 ### 🛠️ Tech Stack & Skills
 
 <p align="center">
-  <!-- Languages -->
+  <!-- Languages & Frontend -->
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" />
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind_css&logoColor=white" />
   <br/>
-  <!-- Backend & Desktop -->
+  <!-- Backend, Desktop & Cloud -->
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
@@ -39,7 +54,7 @@
 
 ---
 
-## 📂 Projects Categorized by Language & Stack (تقسيم المشاريع حسب اللغات والتقنيات)
+## 📂 Projects Categorized by Language & Stack
 
 ### 🔷 1. TypeScript & Full-Stack Applications
 
@@ -73,7 +88,6 @@
 | Project | Description | Tech Stack |
 |---|---|---|
 | [**📚 Public APIs Directory**](https://github.com/jalalasaim2004-ops/public-apis) | A collaborative collection of public REST APIs for developers | `JSON`, `Markdown`, `Open Source` |
-| [**👨‍💻 Personal Bio & Profile**](https://github.com/jalalasaim2004-ops/-Engineer-Jalal-Mahmoudi-) | Developer profile overview repository | `Markdown`, `Docs` |
 
 ---
 
@@ -86,7 +100,21 @@
 
 ---
 
+### 📬 Connect & Hire Me
+
 <div align="center">
-  <p>⚡ <i>"Turning ideas into scalable, efficient, and intelligent digital products."</i></p>
+  <p>Feel free to reach out for collaborations, job opportunities, or projects!</p>
+  <a href="https://www.linkedin.com/in/%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%88%D8%AF%D9%8A-7b2b123a7" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://jalalasaim2004-ops.github.io/-Engineer-Jalal-Mahmoudi-2" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=100&section=footer" width="100%"/>
 </div>
