@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/jalalasaim2004-ops">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%26+Full-Stack+Dev;Building+Modern+Web+%26+Desktop+Apps;AI+Specialist+%26+Cloud+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%26+Full-Stack+Developer;AI+Specialist+%26+Cloud+Enthusiast;Explore+my+projects+categorized+by+tech+stack!" alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,22 +15,20 @@
 - 🚀 **Software Engineer** passionate about building modern web, interactive 3D, and high-performance desktop applications.
 - 💡 **AI Specialist:** Integrating generative AI capabilities (Google GenAI, LLMs) into real-world software.
 - 🛠️ **System Integrator:** Experience developing desktop solutions (Electron) connecting to ERPs like YemenSoft.
-- 🎯 Always learning, experimenting with cutting-edge tech, and building impactful projects.
 
 ---
 
 ### 🛠️ Tech Stack & Skills
 
 <p align="center">
-  <!-- Frontend & 3D -->
-  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <!-- Languages -->
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" />
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind_css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <br/>
-  <!-- Backend, Desktop & Cloud -->
+  <!-- Backend & Desktop -->
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
@@ -41,15 +39,41 @@
 
 ---
 
-### 🌟 Featured Repositories & Projects
+## 📂 Projects Categorized by Language & Stack (تقسيم المشاريع حسب اللغات والتقنيات)
+
+### 🔷 1. TypeScript & Full-Stack Applications
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [**🌟 3D Personal Portfolio**](https://github.com/jalalasaim2004-ops/-Engineer-Jalal-Mahmoudi-2) | Interactive 3D portfolio & personal developer showcase | React 19, Three.js, TailwindCSS |
-| [**⚡ AI Fullstack Dashboard**](https://github.com/jalalasaim2004-ops/admin) | AI-powered management application with Google GenAI & Firebase | React, Express, Firebase, Stripe |
-| [**🛂 Passport Agency System**](https://github.com/jalalasaim2004-ops/Repository-name-) | Passport & visa agency management with Excel (XLSX) exports | React, Vite, SheetJS (XLSX) |
-| [**🛒 YemenSoft POS Electron**](https://github.com/jalalasaim2004-ops/yemensoft-pos-electron) | Desktop Point of Sale integration for YemenSoft ERP | Electron, Node.js, JavaScript |
-| [**🩺 Doctor Clinic System**](https://github.com/jalalasaim2004-ops/doctor) | Medical Clinic Management & Appointments platform | Modern Web Tech |
+| [**🌟 3D Personal Portfolio**](https://github.com/jalalasaim2004-ops/-Engineer-Jalal-Mahmoudi-2) | High-performance 3D portfolio & interactive developer showcase | `TypeScript`, `React 19`, `Three.js`, `TailwindCSS` |
+| [**⚡ AI Fullstack Dashboard**](https://github.com/jalalasaim2004-ops/admin) | Management dashboard powered by AI & Stripe integration | `TypeScript`, `React`, `Google GenAI`, `Firebase`, `Express` |
+| [**🚀 React Router Cloudflare Starter**](https://github.com/jalalasaim2004-ops/react-router-starter-template) | Full-stack serverless SSR application template | `TypeScript`, `React Router 7`, `Cloudflare Workers` |
+
+---
+
+### 🟡 2. JavaScript & Frontend / Web Applications
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**🛂 Passport Agency System**](https://github.com/jalalasaim2004-ops/Repository-name-) | Passport & visa application tracking with Excel (XLSX) import/export | `JavaScript`, `React 19`, `Vite`, `SheetJS (XLSX)` |
+| [**🩺 Doctor & Clinic System**](https://github.com/jalalasaim2004-ops/doctor) | Medical Clinic Management & Doctor Appointments platform | `JavaScript`, `React`, `Web Architecture` |
+
+---
+
+### 🖥️ 3. Desktop Software & ERP Integrations (Electron)
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**🛒 YemenSoft POS Electron**](https://github.com/jalalasaim2004-ops/yemensoft-pos-electron) | Desktop Point of Sale system integrating with YemenSoft ERP | `Electron`, `Node.js`, `JavaScript`, `ERP APIs` |
+
+---
+
+### 🌐 4. APIs & Open Source Resources
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**📚 Public APIs Directory**](https://github.com/jalalasaim2004-ops/public-apis) | A collaborative collection of public REST APIs for developers | `JSON`, `Markdown`, `Open Source` |
+| [**👨‍💻 Personal Bio & Profile**](https://github.com/jalalasaim2004-ops/-Engineer-Jalal-Mahmoudi-) | Developer profile overview repository | `Markdown`, `Docs` |
 
 ---
 
